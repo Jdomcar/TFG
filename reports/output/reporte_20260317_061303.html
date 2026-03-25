@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Informe Auditoría — AuditSec Edu</title>
+  <style>
+    body      { background:#0d1117; color:#e6edf3; font-family:Courier New,monospace; padding:40px; }
+    h1        { color:#00ff88; } h2 { color:#00ff88; margin-top:32px; }
+    p         { color:#8b949e; }
+    table     { width:100%; border-collapse:collapse; margin-top:12px; }
+    th        { background:#161b22; color:#00ff88; padding:8px; text-align:left; }
+    td        { border-bottom:1px solid #21262d; padding:8px; }
+    .badge    { background:#161b22; padding:4px 10px; border-radius:4px; margin-right:8px; }
+  </style>
+</head>
+<body>
+  <h1>⬡ Informe de Auditoría</h1>
+  <p>Generado: 2026-03-17 06:13 &nbsp;|&nbsp; Red: 10.0.2.0/24 &nbsp;|&nbsp; IP local: 10.0.2.15</p>
+
+  <h2>1. Hosts Descubiertos</h2>
+  <table><tr><th>IP</th><th>MAC</th><th>Fabricante</th></tr><tr><td>10.0.2.1</td><td>52:54:00:12:35:00</td><td>QEMU/KVM</td></tr><tr><td>10.0.2.2</td><td>52:54:00:12:35:00</td><td>QEMU/KVM</td></tr><tr><td>10.0.2.3</td><td>08:00:27:57:EC:CD</td><td>VirtualBox</td></tr><tr><td>10.0.2.4</td><td>08:00:27:1B:64:ED</td><td>VirtualBox</td></tr></table>
+
+  <h2>2. Puertos</h2>
+  <table><tr><th>Puerto</th><th>Estado</th><th>Servicio</th><th>Versión</th></tr><tr><td style='color:#00ff88'>21/tcp</td><td>open</td><td>ftp</td><td>vsftpd 2.3.4</td></tr><tr><td style='color:#00ff88'>22/tcp</td><td>open</td><td>ssh</td><td>OpenSSH 4.7p1 Debian 8ubuntu1 (protocol 2.0)</td></tr><tr><td style='color:#00ff88'>23/tcp</td><td>open</td><td>telnet</td><td>Linux telnetd</td></tr><tr><td style='color:#00ff88'>25/tcp</td><td>open</td><td>smtp</td><td>Postfix smtpd</td></tr><tr><td style='color:#00ff88'>53/tcp</td><td>open</td><td>domain</td><td>ISC BIND 9.4.2</td></tr><tr><td style='color:#00ff88'>80/tcp</td><td>open</td><td>http</td><td>Apache httpd 2.2.8 ((Ubuntu) DAV/2)</td></tr><tr><td style='color:#8b949e'>443/tcp</td><td>closed</td><td>https</td><td></td></tr><tr><td style='color:#8b949e'>3000/tcp</td><td>closed</td><td>ppp</td><td></td></tr><tr><td style='color:#00ff88'>3306/tcp</td><td>open</td><td>mysql</td><td>MySQL 5.0.51a-3ubuntu5</td></tr><tr><td style='color:#8b949e'>8080/tcp</td><td>closed</td><td>http-proxy</td><td></td></tr><tr><td style='color:#8b949e'>8443/tcp</td><td>closed</td><td>https-alt</td><td></td></tr></table>
+
+  <h2>3. Vulnerabilidades</h2>
+  <table><tr><th>Script</th><th>Puerto</th><th>Detalle</th></tr><tr><td style='color:#ff4444'>ftp-anon</td><td>21</td><td>Anonymous FTP login allowed (FTP code 230)</td></tr><tr><td style='color:#e6edf3'>banner</td><td>21</td><td>220 (vsFTPd 2.3.4)</td></tr><tr><td style='color:#e6edf3'>banner</td><td>22</td><td>SSH-2.0-OpenSSH_4.7p1 Debian-8ubuntu1</td></tr><tr><td style='color:#e6edf3'>http-headers</td><td>80</td><td>Date: Tue, 17 Mar 2026 10:08:44 GMT
+  Server: Apache/2.2.8 (Ubuntu) DAV/2
+  X-Powered-By: PHP/5.2.4-</td></tr><tr><td style='color:#e6edf3'>http-methods</td><td>80</td><td>Supported Methods: GET HEAD POST OPTIONS</td></tr><tr><td style='color:#ff4444'>mysql-empty-password</td><td>3306</td><td>root account has empty password</td></tr><tr><td style='color:#e6edf3'>banner</td><td>3306</td><td>>\x00\x00\x00\x0A5.0.51a-3ubuntu5\x00\x08\x00\x00\x00efQA1qe+\x
+00,\xAA\x08\x02\x00\x00\x00\x00\x00\</td></tr></table>
+
+  <h2>4. Ataques Simulados</h2>
+  <table><tr><th>Ataque</th><th>Resultado</th><th>Detalle</th></tr><tr><td>SQL Injection</td><td style='color:#ff4444'>FALLIDO</td><td>Sin conexión con Juice Shop</td></tr><tr><td>Fuerza Bruta</td><td style='color:#ff4444'>FALLIDO</td><td>Contraseña no encontrada en el diccionario</td></tr><tr><td>Enumeración de Usuarios</td><td style='color:#ff4444'>FALLIDO</td><td>0 usuarios encontrados</td></tr></table>
+</body>
+</html>

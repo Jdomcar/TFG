@@ -1,0 +1,64 @@
+2026-03-17 04:20:55,604 [INFO] main - Iniciando AuditSec Edu v1.0.0
+2026-03-17 04:20:55,605 [INFO] Herramientas.network - Red detectada: 10.0.2.0/24 | IP: 10.0.2.15
+2026-03-17 04:20:55,605 [INFO] main - Red: {'interfaz': 'eth0', 'ip_local': '10.0.2.15', 'red': '10.0.2.0/24', 'gateway': '10.0.2.1'}
+2026-03-17 04:22:06,253 [INFO] main - Iniciando AuditSec Edu v1.0.0
+2026-03-17 04:22:06,255 [INFO] Herramientas.network - Red detectada: 10.0.2.0/24 | IP: 10.0.2.15
+2026-03-17 04:22:06,255 [INFO] main - Red: {'interfaz': 'eth0', 'ip_local': '10.0.2.15', 'red': '10.0.2.0/24', 'gateway': '10.0.2.1'}
+2026-03-17 04:22:34,867 [INFO] main - Iniciando AuditSec Edu v1.0.0
+2026-03-17 04:22:34,868 [INFO] Herramientas.network - Red detectada: 10.0.2.0/24 | IP: 10.0.2.15
+2026-03-17 04:22:34,869 [INFO] main - Red: {'interfaz': 'eth0', 'ip_local': '10.0.2.15', 'red': '10.0.2.0/24', 'gateway': '10.0.2.1'}
+2026-03-17 04:46:13,970 [INFO] main - Iniciando AuditSec Edu v1.0.0
+2026-03-17 04:46:13,971 [INFO] Herramientas.network - Red detectada: 10.0.2.0/24 | IP: 10.0.2.15
+2026-03-17 04:46:13,971 [INFO] main - Red: {'interfaz': 'eth0', 'ip_local': '10.0.2.15', 'red': '10.0.2.0/24', 'gateway': '10.0.2.1'}
+2026-03-17 04:46:30,371 [INFO] main - Iniciando AuditSec Edu v1.0.0
+2026-03-17 04:46:30,372 [INFO] Herramientas.network - Red detectada: 10.0.2.0/24 | IP: 10.0.2.15
+2026-03-17 04:46:30,373 [INFO] main - Red: {'interfaz': 'eth0', 'ip_local': '10.0.2.15', 'red': '10.0.2.0/24', 'gateway': '10.0.2.1'}
+2026-03-17 04:46:33,224 [INFO] main - Iniciando AuditSec Edu v1.0.0
+2026-03-17 04:46:33,225 [INFO] Herramientas.network - Red detectada: 10.0.2.0/24 | IP: 10.0.2.15
+2026-03-17 04:46:33,225 [INFO] main - Red: {'interfaz': 'eth0', 'ip_local': '10.0.2.15', 'red': '10.0.2.0/24', 'gateway': '10.0.2.1'}
+2026-03-17 04:47:07,254 [INFO] main - Iniciando AuditSec Edu v1.0.0
+2026-03-17 04:47:07,255 [INFO] Herramientas.network - Red detectada: 10.0.2.0/24 | IP: 10.0.2.15
+2026-03-17 04:47:07,256 [INFO] main - Red: {'interfaz': 'eth0', 'ip_local': '10.0.2.15', 'red': '10.0.2.0/24', 'gateway': '10.0.2.1'}
+2026-03-17 05:42:48,087 [INFO] main - Iniciando AuditSec Edu v1.0.0
+2026-03-17 05:42:48,088 [INFO] Herramientas.network - Red detectada: 10.0.2.0/24 | IP: 10.0.2.15
+2026-03-17 05:42:48,088 [INFO] main - Red: {'interfaz': 'eth0', 'ip_local': '10.0.2.15', 'red': '10.0.2.0/24', 'gateway': '10.0.2.1'}
+2026-03-17 05:43:44,348 [INFO] main - Iniciando AuditSec Edu v1.0.0
+2026-03-17 05:43:44,349 [INFO] Herramientas.network - Red detectada: 10.0.2.0/24 | IP: 10.0.2.15
+2026-03-17 05:43:44,349 [INFO] main - Red: {'interfaz': 'eth0', 'ip_local': '10.0.2.15', 'red': '10.0.2.0/24', 'gateway': '10.0.2.1'}
+2026-03-17 05:44:16,953 [INFO] main - Iniciando AuditSec Edu v1.0.0
+2026-03-17 05:44:16,953 [INFO] Herramientas.network - Red detectada: 10.0.2.0/24 | IP: 10.0.2.15
+2026-03-17 05:44:16,954 [INFO] main - Red: {'interfaz': 'eth0', 'ip_local': '10.0.2.15', 'red': '10.0.2.0/24', 'gateway': '10.0.2.1'}
+2026-03-17 06:04:13,396 [INFO] main - Iniciando AuditSec Edu v1.0.0
+2026-03-17 06:04:13,397 [INFO] Herramientas.network - Red detectada: 10.0.2.0/24 | IP: 10.0.2.15
+2026-03-17 06:04:13,397 [INFO] main - Red: {'interfaz': 'eth0', 'ip_local': '10.0.2.15', 'red': '10.0.2.0/24', 'gateway': '10.0.2.1'}
+2026-03-17 06:11:21,977 [INFO] Herramientas.arpscan - Iniciando escaneo ARP en: 10.0.2.0/24
+2026-03-17 06:11:26,737 [INFO] Herramientas.arpscan - Escaneo completado en 4.76s — 4 hosts encontrados
+2026-03-17 06:12:03,552 [INFO] Herramientas.scanner - Escaneando 10.0.2.4 | Perfil: completo | Puertos: 21,22,23,25,53,80,443,3000,3306,8080,8443
+2026-03-17 06:12:03,553 [INFO] Herramientas.scanner - Argumentos nmap: -sV -T4 --version-intensity 5
+2026-03-17 06:12:11,417 [INFO] Herramientas.scanner - Escaneo completado en 7.86s — 10.0.2.4 — 7 abiertos de 11 escaneados
+2026-03-17 06:12:26,052 [INFO] Herramientas.vuln_scanner - Escaneando vulnerabilidades en 10.0.2.4...
+2026-03-17 06:12:37,000 [INFO] Herramientas.vuln_scanner - Hallazgos encontrados: 7
+2026-03-17 06:12:53,853 [INFO] Herramientas.attacker - Ejecutando SQL Injection en el login...
+2026-03-17 06:12:53,923 [INFO] Herramientas.attacker - SQL Injection → FALLIDO
+2026-03-17 06:12:57,735 [INFO] Herramientas.attacker - Iniciando fuerza bruta contra: admin@juice-sh.op
+2026-03-17 06:13:01,912 [INFO] Herramientas.attacker - Enumerando usuarios existentes...
+2026-03-17 06:22:06,893 [INFO] Herramientas.attacker - Ejecutando SQL Injection en el login...
+2026-03-17 06:22:06,952 [INFO] Herramientas.attacker - SQL Injection → FALLIDO
+2026-03-17 06:22:15,028 [INFO] Herramientas.arpscan - Iniciando escaneo ARP en: 10.0.2.0/24
+2026-03-17 06:22:19,296 [INFO] Herramientas.scanner - Escaneando 10.0.2.4 | Perfil: completo | Puertos: 21,22,23,25,53,80,443,3000,3306,8080,8443
+2026-03-17 06:22:19,296 [INFO] Herramientas.scanner - Argumentos nmap: -sV -T4 --version-intensity 5
+2026-03-17 06:22:19,690 [INFO] Herramientas.arpscan - Escaneo completado en 4.66s — 4 hosts encontrados
+2026-03-17 06:22:24,788 [INFO] Herramientas.scanner - Escaneando 10.0.2.4 | Perfil: completo | Puertos: 21,22,23,25,53,80,443,3000,3306,8080,8443
+2026-03-17 06:22:24,789 [INFO] Herramientas.scanner - Argumentos nmap: -sV -T4 --version-intensity 5
+2026-03-17 06:22:26,464 [INFO] Herramientas.scanner - Escaneo completado en 7.17s — 10.0.2.4 — 7 abiertos de 11 escaneados
+2026-03-17 06:22:31,832 [INFO] Herramientas.scanner - Escaneo completado en 7.04s — 10.0.2.4 — 7 abiertos de 11 escaneados
+2026-03-25 04:59:01,660 [INFO] main - Iniciando AuditSec Edu v1.0.0
+2026-03-25 04:59:01,663 [INFO] Herramientas.network - Red detectada: 10.0.2.0/24 | IP: 10.0.2.15
+2026-03-25 04:59:01,663 [INFO] main - Red: {'interfaz': 'eth0', 'ip_local': '10.0.2.15', 'red': '10.0.2.0/24', 'gateway': '10.0.2.1'}
+2026-03-25 04:59:08,157 [INFO] Herramientas.arpscan - Iniciando escaneo ARP en: 10.0.2.0/24
+2026-03-25 04:59:13,038 [INFO] Herramientas.arpscan - Escaneo completado en 4.88s — 4 hosts encontrados
+2026-03-25 04:59:55,977 [INFO] Herramientas.scanner - Escaneando 10.0.2.4 | Perfil: completo | Puertos: 21,22,23,25,53,80,443,3000,3306,8080,8443
+2026-03-25 04:59:55,978 [INFO] Herramientas.scanner - Argumentos nmap: -sV -T4 --version-intensity 5
+2026-03-25 05:00:04,265 [INFO] Herramientas.scanner - Escaneo completado en 8.29s — 10.0.2.4 — 7 abiertos de 11 escaneados
+2026-03-25 05:00:10,051 [INFO] Herramientas.vuln_scanner - Escaneando vulnerabilidades en 10.0.2.4...
+2026-03-25 05:00:21,102 [INFO] Herramientas.vuln_scanner - Hallazgos encontrados: 7
