@@ -184,7 +184,7 @@ class ARPScanner:
         Ejemplo: AA:BB:CC → fabricante registrado para ese prefijo
         Esto es educativo: muestra que las MACs revelan el fabricante.
         """
-        # Tabla reducida de fabricantes comunes (para demo educativa)
+        # Tabla reducida de fabricantes comunes 
         OUI_TABLE = {
             "00:50:56": "VMware",
             "00:0C:29": "VMware",
